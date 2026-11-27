@@ -160,6 +160,20 @@ Design specifications:
 
 Do not flatten the website into a single image.
 
+## Figma Destination
+
+Figma file URL:
+https://www.figma.com/design/k7luAvY7n9yodzAPZl9g2h/Codex-MCP-Connection-Test?node-id=0-1&p=f&t=kfrJQ6udPxGgY2uf-0
+
+Use this existing Figma file as the destination for the entire design.
+
+- Do not create a separate Figma file.
+- Create all pages, frames, components and styles inside this file.
+- Use the connected Figma tools to create native, editable layers.
+- Read all files inside /references before designing.
+- Use all relevant assets inside /assets.
+- Verify that you have write access before starting.
+
 ## Execution
 
 1. Inspect all references and available assets.
