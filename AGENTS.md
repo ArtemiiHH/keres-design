@@ -51,6 +51,7 @@ Black should dominate the website. Use white sections selectively to create cont
 ## Typography
 
 - Large, bold, industrial sans-serif headings.
+- Use Space Grotesk Bold (700) from Google Fonts for every large, bold slogan across the desktop and mobile website designs.
 - Clean and highly readable body typography.
 - Monospaced typography for labels, buttons, captions and section numbers.
 - Strong typographic hierarchy.
